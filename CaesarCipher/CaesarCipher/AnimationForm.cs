@@ -40,7 +40,7 @@ namespace CaesarCipher
             Cipher cipher = new Cipher(alphabet_);
 
             string header = operation_ == "Cipher" ? "🔒 Шифрование." : "🔓 Дешифровка.";
-            string head = $"{header}{Environment.NewLine}Ключ: {key_}{Environment.NewLine}";
+            string head = $"Текст:{Environment.NewLine}{text_}{Environment.NewLine}{header}{Environment.NewLine}Ключ: {key_}{Environment.NewLine}";
 
             string result = "";
 
