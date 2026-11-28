@@ -36,7 +36,7 @@ namespace CaesarCipher
             path = dialog.ShowDialog() == DialogResult.OK ? dialog.FileName : null;
             if (path != null)
             {
-                if (File.ReadAllText(path) == null || File.ReadAllText(path) == "")
+                if (!(File.ReadAllText(path) == null || File.ReadAllText(path) == ""))
                 {
                     TextInputTextBox.Text = File.ReadAllText(path);
                 }
@@ -165,23 +165,23 @@ namespace CaesarCipher
             string a = new string(alphabet_.Chars);
             for (int i = 0; i < a.Length; i++)
             {
-                if (i < 32)
+                if (i < 33)
                 { str1 += a[i]; }
                 else
                 {
-                    if (i < 64)
+                    if (i < 66)
                     { str2 += a[i]; }
                     else
                     {
-                        if (i < 90)
+                        if (i < 92)
                         { str3 += a[i]; }
                         else
                         {
-                            if (i < 116)
+                            if (i < 118)
                             { str4 += a[i]; }
                             else
                             {
-                                if (i < 126)
+                                if (i < 128)
                                 { str5 += a[i]; }
                                 else
                                 { str6 += a[i]; }
